@@ -18,9 +18,7 @@ The goal is to make job market information easier to understand and explore thro
 
 ## 📁 Dashboard File
 
-📥 **[Download Power BI Dashboard (.pbix)](YOUR_PBIX_FILE_LINK_HERE)**
-
----
+📥 [Download Jobs Dashboard (.pbix)](https://github.com/xuuumiii/-Data-Jobs-Dashboard/raw/refs/heads/main/Jobs%20Dashboard.pbix)
 
 ## 🛠️ Skills Showcased
 
