@@ -1,5 +1,7 @@
 # 📊 Data Jobs Dashboard | Power BI
 
+![Market Overview](images/market-overview.png)
+
 <p align="center">
   <img src="images/dashboard-overview.gif" alt="Data Jobs Dashboard Preview" width="100%">
 </p>
@@ -39,13 +41,13 @@ The dashboard provides an interactive view of the data job market, helping users
 
 ### 1️⃣ Page 1: Market Overview
 
-This page provides a high-level overview of the data job market, highlighting important metrics and trends through interactive visualisations.
+This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
 
 ![Market Overview](images/market-overview.png)
 
 ### 2️⃣ Page 2: Detailed Job Analysis
 
-This page provides a more detailed exploration of the job market, allowing users to investigate job-related information and compare different aspects of data careers.
+This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
 
 ![Detailed Job Analysis](images/job-title-analysis.png)
 
@@ -53,20 +55,17 @@ This page provides a more detailed exploration of the job market, allowing users
 
 ## 💡 Key Insights
 
-Some of the important findings from this project:
-
-- 🔹 [Add your first interesting finding]
-- 🔹 [Add your second interesting finding]
-- 🔹 [Add your third interesting finding]
+- 🔹 Identified the most in-demand data-related job titles.
+- 🔹 Analysed salary distributions across different data roles.
+- 🔹 Explored job opportunities across different locations.
 
 ---
-
-## 💻 Tools & Technologies
+##💻 Tools & Technologies
 
 | Tool | Purpose |
-|:---|:---|
-| 📊 Power BI | Dashboard development and visualisation |
-| ⚙️ Power Query | Data cleaning and transformation |
+|---|---|
+| 📊 Power BI | Dashboard development |
+|⚙️ Power Query | Data cleaning and transformation |
 
 ---
 
